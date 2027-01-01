@@ -21,6 +21,8 @@ const addOns = 'Tambahan';
 const openHours = [8, 22];
 
 let products = [];
+// True on the static demo, which has no server to take orders.
+let isDemo = false;
 // Lines saved before options had ids cannot be priced, so they are dropped.
 let cart = JSON.parse(localStorage.getItem('nejiu-cart') || '[]').filter((line) => Array.isArray(line.options));
 let picked = 'all';
@@ -194,7 +196,7 @@ async function loadMenu() {
   try {
     const response = await fetch('/api/products');
     if (!response.ok) throw new Error();
-    products = (await response.json()).products;
+    ({ products, demo: isDemo = false } = await response.json());
     renderCategories();
     renderMenu();
     refreshCart();
@@ -429,7 +431,8 @@ const summaryRows = (items) => items.map((item) => `<li><span>${item.quantity} $
 function renderCheckout() {
   $('#checkout-items').innerHTML = summaryRows(cart.map((line) => ({ quantity: line.qty, name: line.name, options: optionText(line), note: line.note, subtotal: line.price * line.qty })));
   $('#checkout-total').textContent = rupiah(cartTotal());
-  $('#place-order').disabled = !cart.length;
+  $('#place-order').disabled = isDemo || !cart.length;
+  if (isDemo) $('#checkout-error').textContent = 'Ini web demo, jadi pesanan tidak bisa dikirim.';
 }
 
 async function openCheckout() {
@@ -513,6 +516,7 @@ const paymentLabels = { unpaid: 'Belum dibayar', pending: 'Menunggu pembayaran',
 const orderLabels = { pending: 'Menunggu konfirmasi', confirmed: 'Dikonfirmasi', preparing: 'Sedang dibuat', ready: 'Siap diambil', completed: 'Selesai', cancelled: 'Dibatalkan' };
 
 async function showStatus() {
+  if (isDemo) return 'Ini web demo, jadi belum ada pesanan.';
   try {
     const { order } = await request(`/api/orders/${encodeURIComponent(lastOrder)}`);
     $('#status-number').textContent = order.order_number;

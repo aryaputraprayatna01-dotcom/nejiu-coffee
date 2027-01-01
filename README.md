@@ -27,6 +27,10 @@ npm test
 
 Tes memakai database sementara, jadi data asli tidak tersentuh.
 
+## Demo di Vercel
+
+Vercel hanya memasang halaman dan menunya (`vercel.json`). Pesanan, cek pesanan, dan admin mati di sana, karena database SQLite butuh server dengan disk.
+
 ## Susunan folder
 
 ```text
@@ -38,6 +42,7 @@ public/              Semua yang boleh dibuka browser
   assets/vendor/     Motion (animasi, lisensi MIT)
 src/                 Server, grup pilihan, dan halaman admin
 seed/                Isi awal menu dan pilihannya
+scripts/             Pembuat menu untuk demo
 tests/               Tes API
 docs/                Audit pilihan untuk 69 menu
 data/                Database lokal, tidak ikut ke git
