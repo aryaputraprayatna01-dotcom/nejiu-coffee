@@ -1,0 +1,692 @@
+[
+  {
+    "name": "CHOCO CHEESE CAKE",
+    "category": "Pastry",
+    "price": 29500,
+    "image": "/assets/nejiu/choco-cheese-cake.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 69,
+    "description": "Kue cokelat dan keju."
+  },
+  {
+    "name": "BANANA ICE CREAM",
+    "category": "Pastry",
+    "price": 29500,
+    "image": "/assets/nejiu/banana-ice-cream.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 68,
+    "description": ""
+  },
+  {
+    "name": "AMERICANO",
+    "category": "Espresso Based",
+    "price": 27500,
+    "image": "/assets/nejiu/americano.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 67,
+    "description": "Espresso dan air."
+  },
+  {
+    "name": "CHICKEN WINGS",
+    "category": "Snack",
+    "price": 36500,
+    "image": "/assets/nejiu/chicken-wings.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 66,
+    "description": ""
+  },
+  {
+    "name": "DONAT GULA",
+    "category": "Pastry",
+    "price": 10500,
+    "image": "/assets/nejiu/donat-gula.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 65,
+    "description": "Donat tabur gula."
+  },
+  {
+    "name": "BROWNIES",
+    "category": "Pastry",
+    "price": 22500,
+    "image": "/assets/nejiu/brownies.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 64,
+    "description": ""
+  },
+  {
+    "name": "BURNT CHEESECAKE",
+    "category": "Pastry",
+    "price": 27500,
+    "image": "/assets/nejiu/burnt-cheesecake.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 63,
+    "description": ""
+  },
+  {
+    "name": "PEANUT BUTTER AND JELLY",
+    "category": "Snack",
+    "price": 29500,
+    "image": "/assets/nejiu/peanut-butter-and-jelly.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 62,
+    "description": "Roti dengan selai kacang dan jelly."
+  },
+  {
+    "name": "FRENCH TOAST",
+    "category": "Snack",
+    "price": 27500,
+    "image": "/assets/nejiu/french-toast.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 61,
+    "description": ""
+  },
+  {
+    "name": "MIXED BERRY ICE CREAM",
+    "category": "Snack",
+    "price": 22500,
+    "image": "/assets/nejiu/mixed-berry-ice-cream.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 60,
+    "description": "Es krim dengan campuran beri."
+  },
+  {
+    "name": "RISOL MAYO",
+    "category": "Snack",
+    "price": 20500,
+    "image": "/assets/nejiu/risol-mayo.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 59,
+    "description": "Risol isi mayones."
+  },
+  {
+    "name": "TAMAGO SANDO",
+    "category": "Snack",
+    "price": 29500,
+    "image": "/assets/nejiu/tamago-sando.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 58,
+    "description": "Sandwich telur Jepang."
+  },
+  {
+    "name": "FRENCH FRIES",
+    "category": "Snack",
+    "price": 25500,
+    "image": "/assets/nejiu/french-fries.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 57,
+    "description": "Kentang goreng."
+  },
+  {
+    "name": "MAYO MAPLE CHICKEN SKIN",
+    "category": "Snack",
+    "price": 28500,
+    "image": "/assets/nejiu/mayo-maple-chicken-skin.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 56,
+    "description": ""
+  },
+  {
+    "name": "PISANG GORENG CREAM CHEESE",
+    "category": "Snack",
+    "price": 24500,
+    "image": "/assets/nejiu/pisang-goreng-cream-cheese.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 55,
+    "description": "Pisang goreng dengan cream cheese."
+  },
+  {
+    "name": "NORI TEMPURA",
+    "category": "Snack",
+    "price": 28500,
+    "image": "/assets/nejiu/nori-tempura.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 54,
+    "description": ""
+  },
+  {
+    "name": "CRISPY CHICKEN PLATTER",
+    "category": "Snack",
+    "price": 32500,
+    "image": "/assets/nejiu/crispy-chicken-platter.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 53,
+    "description": ""
+  },
+  {
+    "name": "CHICKEN KATSU",
+    "category": "Donburi",
+    "price": 15500,
+    "image": "/assets/nejiu/chicken-katsu.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 52,
+    "description": ""
+  },
+  {
+    "name": "YAKIMESHI",
+    "category": "Donburi",
+    "price": 37500,
+    "image": "/assets/nejiu/yakimeshi.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 51,
+    "description": "Nasi goreng gaya Jepang."
+  },
+  {
+    "name": "NASI GORENG KARE",
+    "category": "Donburi",
+    "price": 40500,
+    "image": "/assets/nejiu/nasi-goreng-kare.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 50,
+    "description": "Nasi goreng bumbu kare."
+  },
+  {
+    "name": "NASI GORENG CHILLI OIL",
+    "category": "Donburi",
+    "price": 40500,
+    "image": "/assets/nejiu/nasi-goreng-chilli-oil.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 49,
+    "description": "Nasi goreng pedas dengan chilli oil."
+  },
+  {
+    "name": "BEEFYAKI UDON",
+    "category": "Udon",
+    "price": 42500,
+    "image": "/assets/nejiu/beefyaki-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 48,
+    "description": ""
+  },
+  {
+    "name": "ABURI MISO UDON",
+    "category": "Udon",
+    "price": 42500,
+    "image": "/assets/nejiu/aburi-miso-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 47,
+    "description": "Udon kuah miso dengan daging aburi."
+  },
+  {
+    "name": "SHOYU CHICKEN UDON",
+    "category": "Udon",
+    "price": 40500,
+    "image": "/assets/nejiu/shoyu-chicken-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 46,
+    "description": "Udon ayam dengan shoyu."
+  },
+  {
+    "name": "TELUR",
+    "category": "Tambahan",
+    "price": 5000,
+    "image": "/assets/nejiu/telur.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 45,
+    "description": "Tambahan telur untuk nasi atau udon."
+  },
+  {
+    "name": "NASI PUTIH",
+    "category": "Tambahan",
+    "price": 5000,
+    "image": "/assets/nejiu/nasi-putih.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 44,
+    "description": "Tambahan nasi putih."
+  },
+  {
+    "name": "BEEF SLICE",
+    "category": "Tambahan",
+    "price": 15500,
+    "image": "/assets/nejiu/beef-slice.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 43,
+    "description": "Tambahan irisan daging sapi."
+  },
+  {
+    "name": "SPICY WHITE CURRY UDON",
+    "category": "Udon",
+    "price": 40500,
+    "image": "/assets/nejiu/spicy-white-curry-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 42,
+    "description": "Udon kari putih pedas."
+  },
+  {
+    "name": "NIKU UDON",
+    "category": "Udon",
+    "price": 42500,
+    "image": "/assets/nejiu/niku-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 41,
+    "description": "Udon dengan daging sapi."
+  },
+  {
+    "name": "CHICKEN CARBONARA UDON",
+    "category": "Udon",
+    "price": 40500,
+    "image": "/assets/nejiu/chicken-carbonara-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 40,
+    "description": "Udon carbonara dengan ayam."
+  },
+  {
+    "name": "BEEF CURRY UDON",
+    "category": "Udon",
+    "price": 42500,
+    "image": "/assets/nejiu/beef-curry-udon.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 39,
+    "description": "Udon kari dengan daging sapi."
+  },
+  {
+    "name": "BLACK TEA JELLY",
+    "category": "Tea",
+    "price": 22500,
+    "image": "/assets/nejiu/black-tea-jelly.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 38,
+    "description": "Teh hitam dengan jelly."
+  },
+  {
+    "name": "STRAWBERRY CANDY TEA",
+    "category": "Tea",
+    "price": 29500,
+    "image": "/assets/nejiu/strawberry-candy-tea.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 37,
+    "description": ""
+  },
+  {
+    "name": "ARTISAN TEA",
+    "category": "Tea",
+    "price": 25500,
+    "image": "/assets/nejiu/artisan-tea.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 36,
+    "description": ""
+  },
+  {
+    "name": "LEMON TEA",
+    "category": "Tea",
+    "price": 24500,
+    "image": "/assets/nejiu/lemon-tea.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 35,
+    "description": "Teh dengan lemon."
+  },
+  {
+    "name": "LYCHEE TEA",
+    "category": "Tea",
+    "price": 28500,
+    "image": "/assets/nejiu/lychee-tea.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 34,
+    "description": "Teh dengan leci."
+  },
+  {
+    "name": "EARL GREY MILK TEA",
+    "category": "Tea",
+    "price": 28500,
+    "image": "/assets/nejiu/earl-grey-milk-tea.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 33,
+    "description": "Teh earl grey dengan susu."
+  },
+  {
+    "name": "MATCHA LATTE",
+    "category": "Basic Non Coffee",
+    "price": 30500,
+    "image": "/assets/nejiu/matcha-latte.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 32,
+    "description": "Matcha dan susu."
+  },
+  {
+    "name": "CHOCOLATE",
+    "category": "Basic Non Coffee",
+    "price": 30500,
+    "image": "/assets/nejiu/chocolate.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 31,
+    "description": "Minuman cokelat."
+  },
+  {
+    "name": "AIR MINERAL",
+    "category": "Basic Non Coffee",
+    "price": 12000,
+    "image": "/assets/nejiu/air-mineral.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 30,
+    "description": "Air mineral botol."
+  },
+  {
+    "name": "CHOCO BERRY",
+    "category": "Signature Non Coffee",
+    "price": 32500,
+    "image": "/assets/nejiu/choco-berry.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 29,
+    "description": "Cokelat dan beri."
+  },
+  {
+    "name": "SPACE JAM",
+    "category": "Signature Non Coffee",
+    "price": 29500,
+    "image": "/assets/nejiu/space-jam.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 28,
+    "description": ""
+  },
+  {
+    "name": "MATCHA STRAWBERRY",
+    "category": "Signature Non Coffee",
+    "price": 33500,
+    "image": "/assets/nejiu/matcha-strawberry.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 27,
+    "description": "Matcha dan stroberi."
+  },
+  {
+    "name": "MANGO BOMB",
+    "category": "Signature Non Coffee",
+    "price": 29500,
+    "image": "/assets/nejiu/mango-bomb.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 26,
+    "description": ""
+  },
+  {
+    "name": "BLUEBERRY SHAKEN AMERICANO",
+    "category": "Signature Sparkling",
+    "price": 33500,
+    "image": "/assets/nejiu/blueberry-shaken-americano.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 25,
+    "description": "Americano rasa blueberry yang dikocok dingin."
+  },
+  {
+    "name": "MANGO AMERICANO",
+    "category": "Signature Sparkling",
+    "price": 29500,
+    "image": "/assets/nejiu/mango-americano.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 24,
+    "description": "Americano dengan mangga."
+  },
+  {
+    "name": "LYCHEE YAKULT",
+    "category": "Signature Sparkling",
+    "price": 28500,
+    "image": "/assets/nejiu/lychee-yakult.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 23,
+    "description": "Leci dan Yakult."
+  },
+  {
+    "name": "WAKE UP CALL",
+    "category": "Signature Sparkling",
+    "price": 32500,
+    "image": "/assets/nejiu/wake-up-call.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 22,
+    "description": ""
+  },
+  {
+    "name": "TROPICAL FIZZ",
+    "category": "Signature Sparkling",
+    "price": 28500,
+    "image": "/assets/nejiu/tropical-fizz.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 21,
+    "description": ""
+  },
+  {
+    "name": "KOPI SUSU SOY",
+    "category": "Kopi Susu",
+    "price": 32500,
+    "image": "/assets/nejiu/kopi-susu-soy.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 20,
+    "description": "Kopi susu dingin dengan susu soya."
+  },
+  {
+    "name": "KOPI SUSU MANTAN",
+    "category": "Kopi Susu",
+    "price": 27500,
+    "image": "/assets/nejiu/kopi-susu-mantan.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 19,
+    "description": ""
+  },
+  {
+    "name": "LONDON FOG",
+    "category": "Kopi Susu",
+    "price": 35000,
+    "image": "/assets/nejiu/london-fog.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 18,
+    "description": "Teh earl grey dengan susu."
+  },
+  {
+    "name": "DIRTY VANILLA MATCHA",
+    "category": "Kopi Susu",
+    "price": 35500,
+    "image": "/assets/nejiu/dirty-vanilla-matcha.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 17,
+    "description": ""
+  },
+  {
+    "name": "SKIPPI LATTE",
+    "category": "Kopi Susu",
+    "price": 32500,
+    "image": "/assets/nejiu/skippi-latte.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 16,
+    "description": ""
+  },
+  {
+    "name": "KOPI SUSU KELAPA",
+    "category": "Kopi Susu",
+    "price": 30500,
+    "image": "/assets/nejiu/kopi-susu-kelapa.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 15,
+    "description": "Kopi susu dingin dengan susu kelapa."
+  },
+  {
+    "name": "OVALTINE CLOUD",
+    "category": "Cloud Series",
+    "price": 32500,
+    "image": "/assets/nejiu/ovaltine-cloud.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 14,
+    "description": "Ovaltine dingin dengan busa lembut."
+  },
+  {
+    "name": "KOPI SUSU CLOUD",
+    "category": "Cloud Series",
+    "price": 32500,
+    "image": "/assets/nejiu/kopi-susu-cloud.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 13,
+    "description": "Kopi susu dingin dengan busa lembut."
+  },
+  {
+    "name": "MATCHA CLOUD",
+    "category": "Cloud Series",
+    "price": 32500,
+    "image": "/assets/nejiu/matcha-cloud.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 12,
+    "description": "Matcha dingin dengan busa lembut."
+  },
+  {
+    "name": "SEASONAL BEANS",
+    "category": "Filter Coffee",
+    "price": 29500,
+    "image": "/assets/nejiu/seasonal-beans.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 11,
+    "description": "Kopi filter dari biji musiman."
+  },
+  {
+    "name": "LOCAL BEANS",
+    "category": "Filter Coffee",
+    "price": 26500,
+    "image": "/assets/nejiu/local-beans.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 10,
+    "description": "Kopi filter dari biji lokal."
+  },
+  {
+    "name": "CAPPUCCINO",
+    "category": "Espresso Based",
+    "price": 28500,
+    "image": "/assets/nejiu/cappuccino.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 9,
+    "description": "Espresso, susu, dan busa susu."
+  },
+  {
+    "name": "MONT BLANC",
+    "category": "Espresso Based",
+    "price": 36000,
+    "image": "/assets/nejiu/mont-blanc.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 8,
+    "description": ""
+  },
+  {
+    "name": "ICE CREAM VANILLA",
+    "category": "Pastry",
+    "price": 10000,
+    "image": "/assets/nejiu/ice-cream-vanilla.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 7,
+    "description": "Es krim vanila."
+  },
+  {
+    "name": "ESPRESSO",
+    "category": "Espresso Based",
+    "price": 10000,
+    "image": "/assets/nejiu/espresso.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 6,
+    "description": "Satu cangkir kecil espresso."
+  },
+  {
+    "name": "MOKKA",
+    "category": "Espresso Based",
+    "price": 33500,
+    "image": "/assets/nejiu/mokka.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 5,
+    "description": "Espresso, cokelat, dan susu."
+  },
+  {
+    "name": "MAGIC",
+    "category": "Espresso Based",
+    "price": 28500,
+    "image": "/assets/nejiu/magic.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 4,
+    "description": ""
+  },
+  {
+    "name": "DIRTY LATTE",
+    "category": "Espresso Based",
+    "price": 30000,
+    "image": "/assets/nejiu/dirty-latte.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 3,
+    "description": ""
+  },
+  {
+    "name": "PICOLLO",
+    "category": "Espresso Based",
+    "price": 28500,
+    "image": "/assets/nejiu/picollo.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 2,
+    "description": "Espresso dan susu dalam gelas kecil."
+  },
+  {
+    "name": "LATTE",
+    "category": "Espresso Based",
+    "price": 28500,
+    "image": "/assets/nejiu/latte.webp",
+    "emoji": "☕",
+    "tag": null,
+    "date": 1,
+    "description": "Espresso dan susu."
+  }
+]

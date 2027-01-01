@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nejiu Coffee Bandung. Pesan kopi, udon, dan nasi goreng, atur level pedas dan gulanya, lalu ambil di toko.">
+  <title>Nejiu Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/assets/vendor/motion.js" defer></script>
+  <script src="/assets/relief.js" defer></script>
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <svg width="0" height="0" hidden aria-hidden="true">
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Zm4 3V7a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm5-2 4 4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  </svg>
+
+  <a class="skip" href="#menu">Langsung ke menu</a>
+
+  <div class="shell">
+    <aside class="side">
+      <a class="logo" href="/" aria-label="Nejiu Coffee, ke halaman awal"></a>
+      <nav aria-label="Kategori menu"><div class="cats" id="cats"></div></nav>
+      <a class="cat visit-link" href="#lokasi">Lokasi</a>
+    </aside>
+
+    <main class="content">
+      <div class="bar">
+        <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Cari menu</span><input id="search" type="search" placeholder="Cari menu" autocomplete="off"></label>
+        <button class="cart-button" id="cart-button" type="button" data-action="cart">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span>Keranjang</span><b id="cart-count" hidden>0</b>
+        </button>
+      </div>
+
+      <section class="hero">
+        <h1 class="sr-only">Lapar apa ngantuk? Pesan di Nejiu Coffee</h1>
+        <span class="logo hero-logo" aria-hidden="true"></span>
+        <button class="half eat" type="button" data-pick="makan">
+          <span class="half-word" aria-hidden="true">Lapar</span>
+          <span class="stage" data-hero="/assets/nejiu/niku-udon.webp"><img src="/assets/nejiu/niku-udon.webp" alt=""></span>
+          <span class="pill">Pilih makanan</span>
+        </button>
+        <button class="half drink" type="button" data-pick="minum">
+          <span class="half-word" aria-hidden="true">apa ngantuk?</span>
+          <span class="stage" data-hero="/assets/nejiu/americano.webp"><img src="/assets/nejiu/americano.webp" alt=""></span>
+          <span class="pill">Pilih minuman</span>
+        </button>
+      </section>
+
+      <section class="menu" id="menu" aria-labelledby="menu-title">
+        <div class="menu-head">
+          <h2 id="menu-title" tabindex="-1">Semua menu</h2>
+          <p id="menu-count" role="status"></p>
+          <label class="sort"><span>Urutkan</span><select id="sort"><option value="">Campuran</option><option value="low">Termurah</option><option value="high">Termahal</option></select></label>
+        </div>
+        <ul class="items" id="items"></ul>
+        <div class="notice" id="notice">Memuat menu…</div>
+      </section>
+
+      <section class="visit" id="lokasi">
+        <div class="visit-block">
+          <h2>Ambil di toko</h2>
+          <p class="open-state" id="open-state"></p>
+          <p>Jl. Kopi No. 07, Bandung<br>Buka 08.00–22.00</p>
+          <a class="pill light" href="https://www.google.com/maps/search/?api=1&query=Jl.+Kopi+No.+07+Bandung" target="_blank" rel="noreferrer">Buka peta</a>
+        </div>
+        <form class="visit-block" id="track-form" novalidate>
+          <h2>Cek pesanan</h2>
+          <label for="track-number">Nomor pesanan</label>
+          <input id="track-number" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SC-…" aria-describedby="track-error">
+          <p class="error" id="track-error" role="alert"></p>
+          <button class="pill light" type="submit">Lihat status</button>
+        </form>
+        <div class="visit-art" aria-hidden="true">
+          <span><span class="stage" data-visit="/assets/nejiu/spicy-white-curry-udon.webp"><img src="/assets/nejiu/spicy-white-curry-udon.webp" alt="" loading="lazy"></span></span>
+          <span><span class="stage" data-visit="/assets/nejiu/matcha-strawberry.webp"><img src="/assets/nejiu/matcha-strawberry.webp" alt="" loading="lazy"></span></span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button class="cart-bar" id="cart-bar" type="button" data-action="cart" hidden><span id="bar-count"></span><span class="sr-only">, lihat keranjang, total</span><b id="bar-total"></b></button>
+
+  <dialog class="sheet product" id="product" aria-labelledby="product-name">
+    <button class="close" type="button" data-action="close" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="product-stage"><span class="stage" id="product-stage"><img id="product-image" alt=""></span></div>
+    <form class="product-form" id="product-form">
+      <div><h2 id="product-name"></h2><p class="price" id="product-price"></p><p id="product-description"></p><p class="addon" id="product-addon" hidden>Ini tambahan, bukan menu utama. Bisa juga dipilih langsung di menu nasi dan udon.</p></div>
+      <div id="product-options"></div>
+      <label class="field">Catatan (boleh kosong)<textarea id="product-note" rows="2" maxlength="200"></textarea></label>
+      <div class="buy">
+        <div class="stepper"><button type="button" data-step="-1" aria-label="Kurangi"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button><output id="product-qty">1</output><button type="button" data-step="1" aria-label="Tambah"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+        <button class="pill" type="submit"><span id="product-submit">Tambah</span> <span id="product-total"></span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="sheet drawer" id="cart" aria-labelledby="cart-title">
+    <button class="close" type="button" data-action="close" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <h2 id="cart-title">Keranjang</h2>
+    <div class="cart-lines" id="cart-lines"></div>
+    <div class="drawer-foot" id="cart-foot"><p class="total"><span>Total</span><b id="cart-total"></b></p><button class="pill" type="button" data-action="checkout">Lanjut pesan</button></div>
+  </dialog>
+
+  <dialog class="sheet checkout" id="checkout" aria-labelledby="checkout-title">
+    <button class="close" type="button" data-action="close" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <form id="checkout-form">
+      <h2 id="checkout-title">Data pemesan</h2>
+      <label class="field">Nama<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+      <label class="field">Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" required pattern="(62|0)8[1-9][0-9]{6,11}" title="Angka saja, mulai dengan 08 atau 62" aria-describedby="phone-help"><small id="phone-help">Angka saja, mulai dengan 08 atau 62</small></label>
+      <fieldset><legend>Cara ambil</legend><div class="choices"><label><input type="radio" name="orderType" value="pickup" checked><span>Ambil di toko</span></label><label><input type="radio" name="orderType" value="delivery"><span>Antar</span></label></div></fieldset>
+      <label class="field" id="address-field" hidden>Alamat lengkap<textarea name="deliveryAddress" rows="3" minlength="10" maxlength="500" autocomplete="street-address"></textarea></label>
+      <label class="field">Catatan <textarea name="notes" rows="2" maxlength="500"></textarea></label>
+      <ul class="summary" id="checkout-items"></ul>
+      <p class="total"><span>Total</span><b id="checkout-total"></b></p>
+      <p class="error" id="checkout-error" role="alert"></p>
+      <button class="pill" id="place-order" type="submit">Kirim pesanan</button>
+    </form>
+    <div id="checkout-success" hidden>
+      <h2 tabindex="-1">Pesanan masuk</h2>
+      <p>Simpan nomor ini:<br><b class="order-number" id="success-number"></b></p>
+      <p class="error" id="pay-error" role="alert"></p>
+      <div class="stack"><button class="pill" type="button" id="pay-order" data-action="pay">Bayar sekarang</button><button class="pill outline" type="button" data-action="status">Cek status pesanan</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="sheet checkout" id="status" aria-labelledby="status-title">
+    <button class="close" type="button" data-action="close" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <h2 id="status-title">Status pesanan</h2>
+    <p class="order-number" id="status-number"></p>
+    <dl><div><dt>Pesanan</dt><dd id="order-status"></dd></div><div><dt>Pembayaran</dt><dd id="payment-status"></dd></div><div><dt>Cara ambil</dt><dd id="order-type"></dd></div></dl>
+    <ul class="summary" id="status-items"></ul>
+    <p class="total"><span>Total</span><b id="status-total"></b></p>
+    <button class="pill outline" type="button" data-action="status">Muat ulang</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><p class="notice">Aktifkan JavaScript untuk memesan.</p></noscript>
+</body>
+</html>

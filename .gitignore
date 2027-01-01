@@ -1,0 +1,11 @@
+# Rahasia
+.env
+
+# Database (berisi data pelanggan)
+data/
+
+# Lokal
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
